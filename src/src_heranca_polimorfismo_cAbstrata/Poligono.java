@@ -1,6 +1,6 @@
 
 // 1. DECLARAÇÃO DO PACOTE
-package src;  // Define que esta classe pertence ao pacote "src"
+package src_heranca_polimorfismo_cAbstrata;  // Define que esta classe pertence ao pacote "src"
 
 // 2. DECLARAÇÃO DA CLASSE
 public abstract class Poligono {// Classe abstrata chamada "Poligono"(pai das clases)

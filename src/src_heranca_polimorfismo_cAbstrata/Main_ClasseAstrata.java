@@ -3,9 +3,9 @@
 * Crie um programa que calcule a area de diferentes figuras geométricas:
 *  Retângulo, TriânguloRetangulo.
 * Use herança para definir uma classe base Poligono e classes filhas para cada figura(Retângulo, TriânguloRetangulo).
-* Use polimorfismo para que o método calcularArea() funcione de forma genérica para todas.
+* Use polimorfismo para que o método calcularArea() funcione de forma especifica para cada um.
  */
-package src;
+package src_heranca_polimorfismo_cAbstrata;
 
 public class Main_ClasseAstrata {
 

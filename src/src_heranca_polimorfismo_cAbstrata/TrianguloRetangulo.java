@@ -2,7 +2,7 @@
  * Classe TrianguloRetangulo herda da classe poligono porque tem as carateristica e metodos
  * mas eu sobreescrevo o metodo getArea da classe pai porque o o calculo da area é unico para cada classe filha TrianguloRetangulo
  */
-package src;
+package src_heranca_polimorfismo_cAbstrata;
 
 
 
